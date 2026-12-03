@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: hexagonal
+
+rates:
+  provider: nbp
+
+api:
+ nbp:
+  base-url: https://api.nbp.pl/api
+  #/exchangerates/rates/a/{code}/?format=json"
+ frankfurter:
+  base-url: https://api.frankfurter.dev/v2
+  #/rates?base=usd
+
