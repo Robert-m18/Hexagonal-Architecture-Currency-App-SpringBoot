@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: currency
+      POSTGRES_USER: currency
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-change-me}
+    ports:
+      - "5432:5432"
+    volumes:
+      - currency-db:/var/lib/postgresql/data
+
+volumes:
+  currency-db:

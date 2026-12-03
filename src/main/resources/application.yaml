@@ -1,6 +1,18 @@
 spring:
   application:
     name: hexagonal
+  datasource:
+    url: jdbc:postgresql://localhost:5432/currency
+    username: currency
+    password: ${DB_PASSWORD:change-me}
+    jpa:
+      hibernate:
+        ddl-auto: validate
+      open-in-view: false
+
+
+
+
 
 rates:
   provider: nbp
