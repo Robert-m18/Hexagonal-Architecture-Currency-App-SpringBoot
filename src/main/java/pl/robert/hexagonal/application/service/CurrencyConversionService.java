@@ -1,4 +1,4 @@
-package pl.robert.hexagonal.application.port.service;
+package pl.robert.hexagonal.application.service;
 
 import jakarta.transaction.Transactional;
 import org.springframework.stereotype.Service;

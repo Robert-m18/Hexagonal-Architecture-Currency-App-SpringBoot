@@ -6,7 +6,7 @@ import org.junit.jupiter.api.extension.ExtendWith;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
 import pl.robert.hexagonal.application.port.out.ConversionHistoryRepository;
-import pl.robert.hexagonal.application.port.service.CurrencyHistoryService;
+import pl.robert.hexagonal.application.service.CurrencyHistoryService;
 import pl.robert.hexagonal.domain.model.ConversionRecord;
 
 import java.math.BigDecimal;
