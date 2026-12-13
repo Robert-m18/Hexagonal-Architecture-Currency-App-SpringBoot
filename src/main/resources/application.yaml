@@ -1,4 +1,10 @@
 spring:
+  kafka:
+    bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:localhost:9092}
+    consumer:
+      group-id: currency-app
+      auto-offset-reset: earliest
+
   liquibase:
     change-log: classpath:db/changelog/db.changelog-master.xml
   application:
@@ -6,7 +12,7 @@ spring:
   datasource:
     url: jdbc:postgresql://localhost:5432/currency
     username: postgres
-    password: ${DB_PASSWORD:change-me}
+    password: ${DB_PASSWORD:KosiaX#1}
   jpa:
     hibernate:
       ddl-auto: validate
@@ -14,6 +20,10 @@ spring:
 
 
 
+messaging:
+  provider: kafka
+  kafka:
+    topic: currency.conversions
 
 
 rates:
